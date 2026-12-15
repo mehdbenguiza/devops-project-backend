@@ -1,7 +1,5 @@
 # Chaîne DevOps pour une API Flask
 
-[![CI/CD](https://github.com/mehdbenguiza/devops-project-backend/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/mehdbenguiza/devops-project-backend/actions/workflows/ci-cd.yml)
-
 Une petite API REST, volontairement simple, qui sert de support à une chaîne DevOps complète : tests, analyse de sécurité, image Docker, déploiement Kubernetes et observabilité.
 
 > **In English:** a minimal Flask API used to demonstrate a full DevOps pipeline: CI/CD, SAST and DAST scans, Docker, Kubernetes (Minikube) and observability.
