@@ -38,7 +38,11 @@ services:
     entrypoint: ["/bin/sh", "-ec"]
     command:
       - |
-        export GF_SECURITY_ADMIN_PASSWORD="$${GF_SECURITY_ADMIN_PASSWORD:-$$(cat /proc/sys/kernel/random/uuid)}"
+        # Keep an explicit override, otherwise generate the initial password at runtime.
+        if [ -z "$$GF_SECURITY_ADMIN_PASSWORD" ]; then
+          read -r GF_SECURITY_ADMIN_PASSWORD < /proc/sys/kernel/random/uuid
+        fi
+        export GF_SECURITY_ADMIN_PASSWORD
         exec /run.sh
     volumes:
       - ./monitoring/datasource.yml:/etc/grafana/provisioning/datasources/incident.yml:ro
