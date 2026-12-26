@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!app.py
+!storage.py
+!telemetry.py
+!wsgi.py

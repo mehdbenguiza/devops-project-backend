@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+instance/
+*.sqlite3*
+.env
+.coverage
+htmlcov/
+.ruff_cache/
+bandit-report.txt
